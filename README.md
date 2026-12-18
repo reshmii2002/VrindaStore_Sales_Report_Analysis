@@ -27,8 +27,8 @@ An interactive MS Excel dashboard analyzing 31,047 sales records (Total Sales: I
 - **Top Channels (by Orders):** **Amazon** (**35.48%**), **Myntra** (**23.36%**), and **Flipkart** (**21.59%**) drove **80.44%** of all orders.
 
 ## Recommendation
-Target **women aged 19–49** in **Maharashtra, Karnataka, and Uttar Pradesh** with focused ads,cupon and offers on **Amazon, Myntra, and Flipkart**.
+Target **women aged 19–49** in **Maharashtra, Karnataka, and Uttar Pradesh** with focused ads, cupons and offers on **Amazon, Myntra, and Flipkart**.
 
-## Files
--[Vrinda_Store_Sales_Analysis.xlsx](https://github.com/user-attachments/files/36546205/Vrinda_Store_Sales_Analysis.xlsx)— Raw data, Pivot Tables, and interactive dashboard
+## File
+[Vrinda_Store_Sales_Analysis.xlsx](https://github.com/user-attachments/files/36546205/Vrinda_Store_Sales_Analysis.xlsx)— Raw data, Pivot Tables, and interactive dashboard
 
